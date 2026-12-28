@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شواهد متابعة رئيس النطاق | الإدارة العامة للتعليم بمنطقة الرياض</title>
+    
+    <!-- استدعاء خط IBM Plex Sans Arabic من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- استدعاء Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        // إعداد الألوان الرسمية المطابقة تماماً للصورة المرفقة (لونان أساسيان فقط)
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#2A876F', // الأخضر الفيروزي (Teal/Emerald)
+                            hover: '#22705C',
+                            light: '#EBF4F1',
+                        },
+                        secondary: {
+                            DEFAULT: '#1B4958', // الأزرق البترولي الداكن (Dark Slate Teal)
+                            hover: '#143743',
+                            light: '#EDF2F4',
+                        },
+                        pageBg: '#F5F7F8',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #F5F7F8;
+            color: #1B4958;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* تدرج الترويسة المطابق تماماً للصورة المرفقة مع الخطوط العمودية الدقيقة */
+        .official-header {
+            background: linear-gradient(270deg, #2A876F 0%, #237467 45%, #1B4958 100%);
+            position: relative;
+        }
+        .official-header::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: repeating-linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.03) 0px,
+                rgba(255, 255, 255, 0.03) 1px,
+                transparent 1px,
+                transparent 18px
+            );
+            pointer-events: none;
+        }
+
+        /* تأثير ناعم وبسيط عند تمرير المؤشر على بطاقة المؤشر */
+        .indicator-card {
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .indicator-card:hover {
+            transform: translateY(-2px);
+            border-color: #2A876F;
+            box-shadow: 0 8px 20px -10px rgba(27, 73, 88, 0.14);
+        }
+
+        /* تخصيص شريط التمرير داخل نافذة إدارة الروابط */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #F5F7F8;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #2A876F;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-pageBg">
+
+    <!-- ==================== الترويسة الرسمية المطابقة للصورة المرفقة ==================== -->
+    <header class="official-header text-white w-full shadow-sm">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10 text-center flex flex-col items-center">
+            
+            <!-- السطر 1 و 2 -->
+            <div class="space-y-1.5 mb-5">
+                <p class="text-base sm:text-lg md:text-xl font-medium tracking-tight text-white/95">
+                    الإدارة العامة للتعليم بمنطقة الرياض
+                </p>
+                <p class="text-sm sm:text-base md:text-lg font-normal text-white/90">
+                    الشؤون التعليمية - إدارة الإدارة المدرسية
+                </p>
+            </div>
+
+            <!-- الشريط الداكن (#1B4958) وبداخله العنوان الرئيسي -->
+            <div class="w-full max-w-5xl bg-secondary rounded-xl sm:rounded-2xl px-5 sm:px-10 py-3.5 sm:py-4.5 shadow-sm mb-5">
+                <h1 class="text-lg sm:text-2xl md:text-3xl font-bold text-white leading-snug">
+                    شواهد متابعة رئيس النطاق وفق الموجهات الاسترشادية
+                </h1>
+            </div>
+
+            <!-- العام الدراسي -->
+            <p class="text-sm sm:text-base md:text-lg font-medium text-white/95 mb-4">
+                العام الدراسي ١٤٤٨هـ
+            </p>
+
+            <!-- الخط الفاصل الأفقي الأبيض الرفيع -->
+            <div class="w-full max-w-5xl h-[1px] bg-white/60 mb-4"></div>
+
+            <!-- رئيس الفريق التنفيذي -->
+            <div class="space-y-1">
+                <p class="text-sm sm:text-base font-normal text-white/90">
+                    رئيس الفريق التنفيذي النطاق السابع / بنات
+                </p>
+                <p class="text-base sm:text-xl md:text-2xl font-bold text-white">
+                    أ. منيفة بنت عبيد بن عيسى العنزي
+                </p>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ==================== شريط الأدوات الإداري ==================== -->
+    <section class="w-full bg-white border-b border-gray-200/80 sticky top-0 z-30 shadow-[0_2px_10px_-6px_rgba(27,73,88,0.08)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
+            
+            <!-- العداد والإرشاد -->
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+                <div class="inline-flex items-center gap-2 bg-primary-light border border-primary/20 text-secondary px-3.5 py-1.5 rounded-lg text-sm font-semibold">
+                    <svg class="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+                    </svg>
+                    <span>المؤشرات المربوطة:</span>
+                    <span id="linkedCounter" class="text-primary font-bold">0 من 17</span>
+                </div>
+                <span class="hidden md:inline-block text-xs text-gray-500">
+                    ألصقي رابط مجلد Google Drive لكل مؤشر من خلال زر إدارة الروابط ثم احفظي التعديلات.
+                </span>
+            </div>
+
+            <!-- زر إدارة روابط الشواهد -->
+            <button
+                id="openAdminBtn"
+                type="button"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-secondary hover:bg-secondary-hover text-white text-sm font-medium px-5 py-2.5 rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-primary/40"
+            >
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                </svg>
+                <span>إدارة روابط الشواهد (Google Drive)</span>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- ==================== المحتوى الرئيسي: شبكة الـ 17 بطاقة ==================== -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
+        
+        <div id="indicatorsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+            <!-- يتم توليد البطاقات الـ 17 برمجياً بدقة وحرفية -->
+        </div>
+
+    </main>
+
+    <!-- ==================== التذييل الرسمي (Footer) ==================== -->
+    <footer class="bg-white border-t border-gray-200 mt-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center space-y-1.5">
+            <p class="text-sm font-semibold text-secondary">
+                الإدارة العامة للتعليم بمنطقة الرياض - الشؤون التعليمية - إدارة الإدارة المدرسية
+            </p>
+            <p class="text-sm font-medium text-primary">
+                رئيس الفريق التنفيذي النطاق السابع / بنات: أ. منيفة بنت عبيد بن عيسى العنزي
+            </p>
+            <p class="text-xs text-gray-500 pt-1">
+                تفتح الشواهد في Google Drive وفق صلاحيات المشاركة.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== نافذة إدارة روابط الشواهد (Admin Modal) ==================== -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-secondary/45 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+        <div class="bg-white w-full max-w-4xl max-h-[90vh] rounded-2xl border border-gray-200 shadow-xl flex flex-col overflow-hidden">
+            
+            <!-- رأس النافذة -->
+            <div class="px-6 py-4 bg-secondary text-white flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-white/90 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/>
+                    </svg>
+                    <div>
+                        <h2 id="adminModalTitle" class="text-base sm:text-lg font-bold">إدارة روابط الشواهد (Google Drive)</h2>
+                        <p class="text-xs text-white/80">أضيفي أو عدّلي أو احذفي رابط المجلد الخاص بكل مؤشر، ثم اضغطي على زر حفظ الروابط.</p>
+                    </div>
+                </div>
+                <button id="closeAdminBtn" type="button" class="p-1.5 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors" aria-label="إغلاق">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- جسم النافذة (الحقول الـ 17) -->
+            <div class="flex-grow overflow-y-auto custom-scrollbar p-5 sm:p-6 bg-pageBg">
+                <div id="adminInputsContainer" class="space-y-4">
+                    <!-- يتم توليد حقول الإدخال عبر JavaScript -->
+                </div>
+            </div>
+
+            <!-- تذييل النافذة -->
+            <div class="px-6 py-4 bg-white border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3 shrink-0">
+                <p class="text-xs text-gray-500">
+                    تحفظ الروابط محلياً داخل المتصفح (localStorage) دون الحاجة لتعديل الكود.
+                </p>
+                <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+                    <button
+                        id="cancelAdminBtn"
+                        type="button"
+                        class="flex-1 sm:flex-none px-5 py-2.5 text-sm font-medium text-secondary bg-white border border-gray-300 hover:bg-gray-50 rounded-lg transition-colors"
+                    >
+                        إلغاء
+                    </button>
+                    <button
+                        id="saveLinksBtn"
+                        type="button"
+                        class="flex-1 sm:flex-none px-6 py-2.5 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-lg transition-colors inline-flex items-center justify-center gap-2"
+                    >
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                        </svg>
+                        <span>حفظ الروابط</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ==================== نافذة تنبيه عدم وجود رابط (Alert Modal) ==================== -->
+    <div id="missingLinkModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-secondary/45 backdrop-blur-[2px]" role="dialog" aria-modal="true">
+        <div class="bg-white w-full max-w-md rounded-2xl border border-gray-200 shadow-xl p-6 text-center space-y-5">
+            <div class="w-14 h-14 mx-auto rounded-full bg-primary-light border border-primary/20 flex items-center justify-center text-primary">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+            </div>
+            <div class="space-y-2">
+                <h3 id="missingModalTitle" class="text-lg font-bold text-secondary">لم يتم إضافة رابط الشواهد بعد</h3>
+                <p id="missingModalText" class="text-sm text-gray-600 leading-relaxed">
+                    يرجى إضافة رابط مجلد Google Drive المخصص لهذا المؤشر من خلال قسم إدارة الروابط.
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center gap-3 pt-1">
+                <button
+                    id="closeMissingBtn"
+                    type="button"
+                    class="w-full sm:w-1/2 px-4 py-2.5 text-sm font-medium text-secondary bg-white border border-gray-300 hover:bg-gray-50 rounded-lg transition-colors"
+                >
+                    إغلاق
+                </button>
+                <button
+                    id="goToAddLinkBtn"
+                    type="button"
+                    class="w-full sm:w-1/2 px-4 py-2.5 text-sm font-semibold text-white bg-primary hover:bg-primary-hover rounded-lg transition-colors"
+                >
+                    إضافة الرابط الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== إشعار تأكيد الحفظ (Toast) ==================== -->
+    <div id="toast" class="fixed bottom-6 left-6 z-50 hidden items-center gap-3 bg-secondary text-white px-5 py-3.5 rounded-xl shadow-lg border border-primary/40 text-sm font-medium">
+        <svg class="w-5 h-5 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <span id="toastMessage">تم حفظ روابط الشواهد بنجاح.</span>
+    </div>
+
+    <!-- ==================== البرمجة والتفاعل (JavaScript) ==================== -->
+    <script>
+        // مفتاح التخزين المحلي في المتصفح
+        const STORAGE_KEY = 'riyadh_edu_scope7_links_1448_v2';
+
+        // قائمة المؤشرات الـ 17 كاملة وحرفياً كما وردت في الاستمارة
+        const indicators = [
+            {
+                id: 1,
+                text: "المشاركة في اختيار أعضاء الفريق المساند مساعد رئيس النطاق، أخصائيو نواتج التعلم، أخصائي النشاط الطلابي، أخصائي التوجيه الطلابي، أخصائي الإدارة المدرسية بالتنسيق مع الجهات ذات العلاقة وحصر الزيادة أو الاحتياج والرفع بذلك إلى جهة الاختصاص."
+            },
+            {
+                id: 2,
+                text: "حصر خبرات المشرفين التنفيذيين في مجالات الممارسات الإشرافية، وضمان توزيعهم على العناقيد وفق الاحتياج."
+            },
+            {
+                id: 3,
+                text: "اختيار وتحديد مدارس كل عنقود بما يتواءم مع آليات النجاح المرحلي والرفع بذلك إلى المشرف العام على النطاقات."
+            },
+            {
+                id: 4,
+                text: "بناء خطة فصلية سنوية لآليات دعم المدارس، بما فيها تصنيف مدارس النطاق وفق معايير التقويم المدرسي، الانضباط التعليمي، نواتج التعلم، الالتزام المدرسي، وبما يضمن تقديم الدعم اللازم وفق الاحتياج، ورفعها للمشرف العام على النطاقات."
+            },
+            {
+                id: 5,
+                text: "الإشراف على تنفيذ الأعمال والبرامج والمبادرات الداعمة لتحسين مستويات الأداء، والرفع بالتقارير الدورية للمشرف العام على النطاقات."
+            },
+            {
+                id: 6,
+                text: "الإشراف على أعضاء الفريق المساند في تنفيذ مهامهم، وتصنيف المدارس، وبناء خطط الدعم والتحسين والتدخلات العلاجية وفقاً للاحتياج."
+            },
+            {
+                id: 7,
+                text: "تنسيق العمل بين المشرفين التنفيذيين وأعضاء الفريق المساند، بما يضمن تكامل الأدوار وتوحيد التوجيهات ومنع الازدواجية في تقديم الدعم للمدارس."
+            },
+            {
+                id: 8,
+                text: "اعتماد خطط المشرفين التنفيذيين لإدارة أداء مدارس العنقود، وفق مستهدفات قابلة للقياس وإجراءات دعم تتناسب مع احتياجات المدارس وأولوياتها."
+            },
+            {
+                id: 9,
+                text: "تنفيذ الزيارات الميدانية للمدارس ومتابعة مؤشراتها، وتوجيه الدعم وفق الاحتياج واستثمار الخبرات والممارسات المتميزة."
+            },
+            {
+                id: 10,
+                text: "الرفع بالاحتياج التدريبي للمشرفين التنفيذيين إلى المشرف العام على النطاقات."
+            },
+            {
+                id: 11,
+                text: "رعاية مجتمعات التعلم المهنية للمشرفين التنفيذيين والفريق المساند."
+            },
+            {
+                id: 12,
+                text: "حصر التحديات التي تواجه مدارس النطاق والتحديات المتعلقة بالانضباط والمشكلات السلوكية واقتراح الحلول المناسبة، والرفع بذلك للمشرف العام على النطاقات."
+            },
+            {
+                id: 13,
+                text: "الإشراف على أداء المشرفين التنفيذيين ومتابعة سير الأعمال التعليمية والإدارية والتنظيمية، والتحقق من الالتزام بالأنظمة واللوائح والأدلة المعتمدة، وتهيئة بيئات تعليمية آمنة ومحفزة، ومعالجة ما يطرأ من تحديات."
+            },
+            {
+                id: 14,
+                text: "تقييم الأداء الوظيفي لمساعد الرئيس وأعضاء الفريق المساند والمشرفين التنفيذيين، وتقديم التغذية الراجعة اللازمة لتطوير الأداء."
+            },
+            {
+                id: 15,
+                text: "الإشراف على التزام المشرفين التنفيذيين بإنجاز عمليات تقييم الأداء الوظيفي ومواثيق الأداء لمديري المدارس بالنطاق وفق الإطار الزمني المعتمد."
+            },
+            {
+                id: 16,
+                text: "متابعة الشكاوي والقضايا الفنية المتعلقة بمدارس النطاق مع المشرفين التنفيذيين والجهات ذات العلاقة لمعالجتها والرفع بما يتطلب اتخاذ إجراء وفق الأنظمة والإجراءات المعتمدة."
+            },
+            {
+                id: 17,
+                text: "القيام بالمهام والمسؤوليات الواردة في الدليل التنظيمي لإدارة التعليم العامة، والعمل وفق النموذج الإشرافي في ضوء تمكين المدرسة، وإنجاز أي مهام يكلف بها حسب متطلبات العمل والمستهدفات الوزارية."
+            }
+        ];
+
+        let savedLinks = {};
+        let selectedMissingIndicatorId = null;
+
+        // قراءة الروابط المحفوظة من localStorage
+        function loadLinks() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                savedLinks = raw ? JSON.parse(raw) : {};
+            } catch (e) {
+                console.error("تعذر تحميل الروابط من المتصفح:", e);
+                savedLinks = {};
+            }
+        }
+
+        // حفظ الروابط في localStorage
+        function persistLinks() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(savedLinks));
+            } catch (e) {
+                console.error("تعذر حفظ الروابط في المتصفح:", e);
+            }
+        }
+
+        // تصحيح الرابط إن كان بدون https://
+        function normalizeUrl(url) {
+            if (!url) return '';
+            const trimmed = url.trim();
+            if (!trimmed) return '';
+            if (!/^https?:\/\//i.test(trimmed)) {
+                return 'https://' + trimmed;
+            }
+            return trimmed;
+        }
+
+        // تحديث عداد المؤشرات المربوطة
+        function updateCounter() {
+            const count = indicators.filter(item => (savedLinks[item.id] || '').trim().length > 0).length;
+            document.getElementById('linkedCounter').textContent = `${count} من ${indicators.length}`;
+        }
+
+        // عرض شبكة البطاقات الـ 17
+        function renderGrid() {
+            const grid = document.getElementById('indicatorsGrid');
+            grid.innerHTML = '';
+
+            indicators.forEach(item => {
+                const card = document.createElement('article');
+                card.className = 'indicator-card bg-white border border-gray-200 rounded-xl p-6 flex flex-col justify-between h-full shadow-[0_1px_3px_rgba(27,73,88,0.04)]';
+
+                const link = (savedLinks[item.id] || '').trim();
+                const hasLink = link.length > 0;
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-flex items-center justify-center bg-secondary text-white px-3.5 py-1 rounded-lg text-sm font-bold">
+                                المؤشر ${item.id}
+                            </span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-full ${
+                                hasLink
+                                    ? 'bg-primary-light text-primary'
+                                    : 'bg-gray-100 text-gray-500'
+                            }">
+                                ${hasLink ? 'تم ربط المجلد' : 'بانتظار الرابط'}
+                            </span>
+                        </div>
+                        <p class="text-[15px] text-gray-800 leading-[1.85] font-normal">
+                            ${item.text}
+                        </p>
+                    </div>
+
+                    <div class="pt-5 mt-6 border-t border-gray-100">
+                        <button
+                            type="button"
+                            data-id="${item.id}"
+                            class="open-evidence-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold border transition-colors ${
+                                hasLink
+                                    ? 'bg-primary text-white border-primary hover:bg-primary-hover'
+                                    : 'bg-primary-light text-secondary border-primary/20 hover:bg-primary hover:text-white hover:border-primary'
+                            }"
+                        >
+                            <span>📁</span>
+                            <span>عرض الشواهد</span>
+                        </button>
+                    </div>
+                `;
+
+                grid.appendChild(card);
+            });
+
+            // ربط الأحداث لأزرار عرض الشواهد
+            document.querySelectorAll('.open-evidence-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const id = Number(btn.getAttribute('data-id'));
+                    handleOpenEvidence(id);
+                });
+            });
+
+            updateCounter();
+        }
+
+        // معالجة فتح رابط الشواهد أو إظهار رسالة التنبيه
+        function handleOpenEvidence(id) {
+            const rawLink = (savedLinks[id] || '').trim();
+            if (rawLink) {
+                window.open(normalizeUrl(rawLink), '_blank', 'noopener,noreferrer');
+            } else {
+                selectedMissingIndicatorId = id;
+                document.getElementById('missingModalTitle').textContent = `لم يتم إضافة رابط المؤشر ${id}`;
+                document.getElementById('missingModalText').textContent = `لم يُضف رابط مجلد Google Drive المخصص لشواهد المؤشر رقم ${id} بعد. يمكنك إضافته الآن مباشرة من قسم إدارة الروابط.`;
+                openModal('missingLinkModal');
+            }
+        }
+
+        // بناء حقول الإدخال داخل نافذة إدارة الروابط
+        function renderAdminInputs() {
+            const container = document.getElementById('adminInputsContainer');
+            container.innerHTML = '';
+
+            indicators.forEach(item => {
+                const currentVal = savedLinks[item.id] || '';
+                const row = document.createElement('div');
+                row.className = 'bg-white border border-gray-200 rounded-xl p-4 space-y-2.5';
+
+                row.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <span class="shrink-0 w-7 h-7 rounded-lg bg-secondary text-white text-xs font-bold flex items-center justify-center mt-0.5">
+                            ${item.id}
+                        </span>
+                        <label for="input-link-${item.id}" class="text-xs sm:text-sm font-medium text-gray-800 leading-relaxed">
+                            ${item.text}
+                        </label>
+                    </div>
+                    <div class="sm:pr-10 flex items-center gap-2">
+                        <input
+                            id="input-link-${item.id}"
+                            type="url"
+                            dir="ltr"
+                            value="${currentVal.replace(/"/g, '&quot;')}"
+                            placeholder="https://drive.google.com/drive/folders/..."
+                            class="w-full px-3.5 py-2 text-sm text-left bg-pageBg border border-gray-300 rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-colors placeholder:text-gray-400"
+                        />
+                        <button
+                            type="button"
+                            data-clear-id="${item.id}"
+                            title="حذف الرابط"
+                            class="clear-single-link shrink-0 px-3 py-2 text-xs font-medium text-secondary bg-gray-100 hover:bg-gray-200 border border-gray-200 rounded-lg transition-colors"
+                        >
+                            مسح
+                        </button>
+                    </div>
+                `;
+                container.appendChild(row);
+            });
+
+            // زر مسح رابط مؤشر محدد
+            document.querySelectorAll('.clear-single-link').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const id = btn.getAttribute('data-clear-id');
+                    const input = document.getElementById(`input-link-${id}`);
+                    if (input) {
+                        input.value = '';
+                        input.focus();
+                    }
+                });
+            });
+        }
+
+        // فتح / إغلاق النوافذ المنبثقة
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // عرض إشعار Toast مؤقت
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3500);
+        }
+
+        // تهيئة التطبيق عند تحميل الصفحة
+        document.addEventListener('DOMContentLoaded', () => {
+            loadLinks();
+            renderGrid();
+
+            // فتح نافذة إدارة الروابط
+            document.getElementById('openAdminBtn').addEventListener('click', () => {
+                renderAdminInputs();
+                openModal('adminModal');
+            });
+
+            // إغلاق نافذة إدارة الروابط
+            document.getElementById('closeAdminBtn').addEventListener('click', () => closeModal('adminModal'));
+            document.getElementById('cancelAdminBtn').addEventListener('click', () => closeModal('adminModal'));
+
+            // حفظ جميع الروابط
+            document.getElementById('saveLinksBtn').addEventListener('click', () => {
+                indicators.forEach(item => {
+                    const input = document.getElementById(`input-link-${item.id}`);
+                    if (input) {
+                        const val = input.value.trim();
+                        if (val) {
+                            savedLinks[item.id] = val;
+                        } else {
+                            delete savedLinks[item.id];
+                        }
+                    }
+                });
+                persistLinks();
+                renderGrid();
+                closeModal('adminModal');
+                showToast('تم حفظ روابط الشواهد بنجاح.');
+            });
+
+            // إغلاق نافذة التنبيه
+            document.getElementById('closeMissingBtn').addEventListener('click', () => closeModal('missingLinkModal'));
+
+            // الانتقال مباشرة إلى خانة إدخال الرابط داخل نافذة الإدارة
+            document.getElementById('goToAddLinkBtn').addEventListener('click', () => {
+                closeModal('missingLinkModal');
+                renderAdminInputs();
+                openModal('adminModal');
+                if (selectedMissingIndicatorId) {
+                    setTimeout(() => {
+                        const targetInput = document.getElementById(`input-link-${selectedMissingIndicatorId}`);
+                        if (targetInput) {
+                            targetInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            targetInput.focus();
+                        }
+                    }, 150);
+                }
+            });
+
+            // إغلاق النوافذ عند النقر خارج الإطار
+            ['adminModal', 'missingLinkModal'].forEach(modalId => {
+                const el = document.getElementById(modalId);
+                el.addEventListener('click', (e) => {
+                    if (e.target === el) closeModal(modalId);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
